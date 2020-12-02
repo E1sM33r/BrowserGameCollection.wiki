@@ -1,1 +1,4 @@
-....
+Für das Projekt wird eine Webseite erstellt die als eine Sammlung von kleinen Browsergames dienen wird. <br/>
+Der Benutzer verfügt bei Aufruf der Webseite die Möglichkeit eine Auswahl über die dargestellten Games zu treffen. Diese Spiele variieren im Genre um eine Palette an Variation anzubieten. Die dabei zur Verfügung stehenden Spiele werden über das HTML5 Framework “Phaser” realisiert. <br/> 
+Für den Benutzer sind die Spiele ohne Account spielbar, man erhält durch das Erstellen eines Accounts jedoch zusätzliche Features. Scores, die während des Spielverlaufs erreicht werden, werden durch ein Highscore-System festgehalten und in einer erstellten Highscore Liste gespeichert.  <br/>
+Jedes Spiel verfügt über seine eigene Seite auf der alle dazugehörenden Informationen gesammelt werden. Die Informationen die auf der jeweiligen Seite aufgeführt werden dienen unter anderem dazu die Spiele über die Suche zu finden, oder im Falle eines vorhandenen Accounts durch eine Favoriten Funktion abzuspeichern. Für die Umsetzung des Back-End wird dabei das Web Framework “Laravel” zu Einsatz kommen.
