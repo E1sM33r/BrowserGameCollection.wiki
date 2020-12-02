@@ -2,11 +2,11 @@
 
 ###  High Priority
    * Basic Account Verwaltung
-      1. Registrierung
-      1. Login
+      * Registrierung
+      * Login
    * Profile
-      1. Username, Bild, Beschreibung
-      1. Profilseite mit Infos
+      * Username, Bild, Beschreibung
+      * Profilseite mit Infos
 
 ###  Medium Priority
 
