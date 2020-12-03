@@ -2,12 +2,62 @@
 
 ###  High Priority
    * Basic Account Verwaltung
-      * Registrierung
+      * Registrierung  
+        * Um zusätzliche Funktionen der Website zu benutzen, kann der Benutzer über die Registrierung mit seiner E-Mail Adresse und einem Passwort ein Konto erstellen um über erwähnte zusätzliche Funktionen zu verfügen.
       * Login
+        * Der Benutzer kann sich mit seinem (falls vorhanden) Account per E-Mail und Passwort einloggen.
+      * Passwort ändern
+        * Wechsel des festgelegten Passworts
    * Profile
-      * Username, Bild, Beschreibung
+      * Username, Bild
+        * Identifikationsmerkmale die angepasst werden um einen eindeutigen Benutzer zu unterscheiden.
       * Profilseite mit Infos
+        * Ergänzende Personalisierungsfunktionen um aktuelle Informationen über den jeweiligen Account zu verwalten.
+   * Game Seiten
+      * Titel
+        * Name des jeweiligen Spiels das unter anderem für die Suche zur Identifikation gebraucht wird.
+      * Beschreibung
+        * Ausführliche Beschreibung des Spiels, ggf. werden dort für den Benutzer auch Ziele und Steuerung erklärt.
+      * Vorschaubild
+        * Thumbnail, um dem Benutzer einen kurzen visuellen Eindruck über das Spiel zu vermitteln.
+      * Spielfenster
+        * Definierter Darstellungsbereich in dem das Spiel laufen wird.
+      * Tags
+        * Stichwortsammlung die Elemente eines Spiels auflisten und für das Filtern zum Einsatz kommen.
+   * Highscores
+      * Highscore Listen
+        * Jedes Spiel verfügt auf seiner eigenen Seite eine eigene Highscore Liste, die die Leistungen der Spieler darstellt.
 
 ###  Medium Priority
+   * Games bewerten
+      * Bewertungsmuster
+        * Eine Bewertung kann für das Spiel hinterlassen werden die in Form von 1 bis 5 Sternen verteilt werden darf.
+      * Durchschnittswertung
+        * Zusammenfassung der verteilten Bewertungen aller User.
+      * Suche durch Bewertung 
+        * Benutzer können Spiele nach Bewertungen filtern.
+   * Games merken
+      * Favorisieren der Spiele
+        * Wenn der Benutzer Gefallen an einem Spiel findet, kann er sich über eine favorisieren Funktion, das Spiel "merken"
+      * Favoriten Tab
+        * Eine extra Seite auf der alle der favorisierten Games aufgelistet werden.
+   * Game Suche
+      * Namen Suche
+        * Suchfunktion über welche die Spiele mit ihrem Namen gesucht werden können.
+      * Tag Filter
+        * Neben der Suche über den Namen, können Spiele ebenfalls über ihre Tags gefiltert werden.
+      * Sortierung nach Name/Bewertung/Favos
+        * 
+   *Erweiterte Highscore Listen
+      * Extra Highscore Tab
+        * Seite die eine Auflistung der vorhandenen Scores aufführt.
+      * Auswahl der Spiele
+        * Anzeige der Highscores kann über die Auswahl eines Spiels erfolgen.
+      * (Globaler Highscore)
+
+
+
+
+
 
 ## Nice-to-have Features
