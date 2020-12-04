@@ -8,10 +8,10 @@
       * Login
         * Der Benutzer kann sich mit seinem (falls vorhanden) Account per E-Mail und Passwort einloggen.
       * Passwort ändern
-        * Wechsel des festgelegten Passworts
+        * Wechsel des festgelegten Passworts.
  * Profile
       * Username, Bild
-        * Identifikationsmerkmale die angepasst werden um einen eindeutigen Benutzer zu unterscheiden.
+        * Identifikationsmerkmale die angepasst werden um einen eindeutigen Benutzer zu unterscheiden. Namen der z.B. zusammen für die Darstellung des erzielten Highscore auf der Tabelle angezeigt wird mit einem Bild das als Avatar dient.
       * Profilseite mit Infos
         * Ergänzende Personalisierungsfunktionen um aktuelle Informationen über den jeweiligen Account zu verwalten.
  * Game Seiten
