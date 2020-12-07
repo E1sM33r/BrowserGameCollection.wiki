@@ -47,4 +47,26 @@
    * Grafiken die das Spiel hübscher gestalten sollen.
  * Ball/Schläger Variation
    * Option die Art des Balls oder des Schlägers zu verändern. Das z.B. statt eines Baseballs, ein Tennisball geschlagen werden kann, wodurch sich andere Ergebnisse erzielen lassen.
+
+### Moorhuhn
+ * WIP
+
+#### High Priority
+ * Bewegung - Ziele
+   * WIP
+ * Schuss Mechanik
+   * WIP
+ * Munitionssystem
+   * WIP
+ * Zeitbegrenzung
+   * WIP
+ * Highscore Counter
+   * WIP
+
+#### Medium Priority
+ * Grafiken
+   * Grafiken die das Spiel hübscher gestalten sollen.
+ * Variation Ziele
+   * WIP
+
 ## Nice-to-have Features
