@@ -30,10 +30,11 @@
  * Grafiken
    * Grafiken die das Spiel hübscher gestalten sollen.
  * Zusätzliche Items
-   * Weitere Objekte oder inklusiver Inhalt des Foods der weitere Effekte hervorrufen kann. Beispiele: invertierte Steuerung oder Tempo Boost. 
+   * Weitere Objekte bzw. Food-Items, welche spezielle Effekte hervorrufen können und unterschiedlich viele Punkte geben. Beispiele: invertierte 
+     Steuerung oder Tempo Boost. 
 
 ### Baseball
- * Ein Spiel bei dem die Funktionalität des Schlägers in Zusammenspiel mit einem der Physics Systeme arbeiten soll. Der zu Beginn fallende Ball muss mit einem guten timing erwischt werden um in einer bestimmten Geschwindigkeit durch die Luft geschossen zu werden.
+ * Ein Spiel bei dem die Funktionalität des Schlägers in Zusammenspiel mit einem der Physics Systeme arbeiten soll. Der zu Beginn fallende Ball muss mit einem guten Timing erwischt werden um in einer bestimmten Geschwindigkeit durch die Luft geschossen zu werden.
 
 #### High Priority
  * Schläger
@@ -68,12 +69,12 @@
  * Grafiken
    * Grafiken die das Spiel hübscher gestalten sollen.
  * Variation Ziele
-   * Ziele die Unterschiedliche Properties haben (Geschwindigkeit, Doppelte Punktzahl für Schwieirigkeit)
+   * Ziele die Unterschiedliche Properties haben (Geschwindigkeit, Doppelte Punktzahl für Schwierigkeit)
 
 ## Nice-to-have Features
 
 #### Medium Priority
  * Externe Spiele hinzufügen
    * Die Möglichkeit weitere Open Source Spiele von Phaser, zur Füllung der Spieleseite, hinzuzufügen.
- * Achievment Belohnungen
+ * Achievement Belohnungen
    * Für das Erfüllen von den Achievements kann der Benutzer z.B. customizable Gear freischalten, die bestimmte Elemente in den jeweiligen Spielen dann verändern kann.
