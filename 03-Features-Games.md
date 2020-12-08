@@ -48,25 +48,31 @@
  * Ball/Schläger Variation
    * Option die Art des Balls oder des Schlägers zu verändern. Das z.B. statt eines Baseballs, ein Tennisball geschlagen werden kann, wodurch sich andere Ergebnisse erzielen lassen.
 
-### Moorhuhn
- * WIP
+### Moorhuhn-like
+ * Ziele bewegen sich über das Spielfenster und müssen durch eine vom Spieler geführte Waffe zerstört werden. Highscore wird ermittelt über die Anzahl der erfolgreich getroffenen Ziele während Ablauf der Zeit
 
 #### High Priority
  * Bewegung - Ziele
-   * WIP
+   * Random generierte Bewegungen/Positionen der Ziele die ihre laufende Bewegung entweder über den Screen durchführen oder an einer stehenden Position auftauchen.
  * Schuss Mechanik
-   * WIP
+   * Der Spieler führt über die Maus ein Fadenkreuz dass per Klick ausgelöst werden kann um zu überprüfen ob das Ziel damit kollidiert und dadurch als Treffer verbucht wird.
  * Munitionssystem
-   * WIP
+   * Die Anzahl der Schüsse die der Spieler pro Magazin auslösen kann. Dafür muss eine Funktion zum Nachladen vorhanden sein die nach einem leeren Magazin aufgerufen wird und auch manuell für ein vorzeitiges Nachladen benutzbar wäre.
  * Zeitbegrenzung
-   * WIP
+   * Zeitlimit der den Spielablauf irgendwann unterbricht, da der Highscore nicht nach Erreichen eines Ziels oder scheitern einer Aufgabe bestimmt wird.
  * Highscore Counter
-   * WIP
+   * Highscore wird durch die Anzahl der getroffenen Ziele während des vorgegebenen Zeit Limits bestimmt.
 
 #### Medium Priority
  * Grafiken
    * Grafiken die das Spiel hübscher gestalten sollen.
  * Variation Ziele
-   * WIP
+   * Ziele die Unterschiedliche Properties haben (Geschwindigkeit, Doppelte Punktzahl für Schwieirigkeit)
 
 ## Nice-to-have Features
+
+#### Medium Priority
+ * Externe Spiele hinzufügen
+   * Die Möglichkeit weitere Open Source Spiele von Phaser zur Füllung der Spieleseite
+ * Variation Ziele
+   * Ziele die Unterschiedliche Properties haben (Geschwindigkeit, Doppelte Punktzahl für Schwieirigkeit)
