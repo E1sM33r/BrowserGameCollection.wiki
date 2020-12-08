@@ -73,6 +73,6 @@
 
 #### Medium Priority
  * Externe Spiele hinzufügen
-   * Die Möglichkeit weitere Open Source Spiele von Phaser zur Füllung der Spieleseite
- * Variation Ziele
-   * Ziele die Unterschiedliche Properties haben (Geschwindigkeit, Doppelte Punktzahl für Schwieirigkeit)
+   * Die Möglichkeit weitere Open Source Spiele von Phaser, zur Füllung der Spieleseite, hinzuzufügen.
+ * Achievment Belohnungen
+   * Für das Erfüllen von den Achievements kann der Benutzer z.B. customizable Gear freischalten, die bestimmte Elemente in den jeweiligen Spielen dann verändern kann.
