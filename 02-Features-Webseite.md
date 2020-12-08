@@ -11,8 +11,9 @@
         * Wechsel des festgelegten Passworts.
  * Profile
       * Username, Bild
-        * Identifikationsmerkmale die angepasst werden um einen eindeutigen Benutzer zu unterscheiden. Namen der z.B. zusammen für die Darstellung des erzielten Highscore auf der Tabelle angezeigt wird mit einem Bild das als Avatar dient.
-      * Profilseite mit Infos
+        * Identifikationsmerkmale die angepasst werden um einen eindeutigen Benutzer zu unterscheiden. Nicknamen, der für die Darstellung des erzielten 
+          Highscore auf der Tabelle angezeigt wird mit einem Bild, das als Avatar dient.
+      * Profilseite mit Informationen
         * Ergänzende Personalisierungsfunktionen um aktuelle Informationen über den jeweiligen Account zu verwalten.
  * Game Seiten
       * Titel
@@ -47,30 +48,32 @@
         * Suchfunktion über welche die Spiele mit ihrem Namen gesucht werden können.
       * Tag Filter
         * Neben der Suche über den Namen, können Spiele ebenfalls über ihre Tags gefiltert werden.
-      * Sortierung nach Name/Bewertung/Favos
-        * 
+      * Sortierung nach Name/Bewertung/Favoriten
+        * Die Suchergebnisse können nach Name, Durchschnittsbewertung, Anzahl an Favorisierungen, etc. sortiert werden
  *Erweiterte Highscore Listen
       * Extra Highscore Tab
-        * Seite die eine Auflistung der vorhandenen Scores aufführt.
+        * Seite, auf der die Highscores aller Spiele einzusehen sind.
       * Auswahl der Spiele
-        * Anzeige der Highscores kann über die Auswahl eines Spiels erfolgen.
+        * Es kann speziell nach den Highscores bestimmter Spiele gesucht werden.
       * (Globaler Highscore)
 
 ## Nice-to-have Features
  * Freundesliste
       * Freunde hinzufügen
-        * User können andere User über eine Form von ID ihrer eigenen Freundesliste hinzufügen.
-      * Highlighten von Freunden
-        * Personen aus der Freundesliste können auf den Listen für die Highscores hervorgehoben werden um aus der Masse die Scores zu finden mit denen man sich unter Freunden vergleichen will.
+        * User können andere User an Freundesanfrage senden und zu ihrer Freundesliste hinzufügen.
+      * Hervorheben von Freunden in Highscores
+        * Personen aus der Freundesliste können auf den Listen für die Highscores hervorgehoben werden, um sich direkt mit seinen Freunden zu 
+          vergleichen.
      
  * Kommentare
       * Kommentare unter Spielen
         * Benutzer können für jedes Spiel Kommentare verfassen
-      * (Kommentarbereich auf Profilen)
+      * Kommentarbereich auf Profilen
         * Spieler können sich gegenseitig Kommentare auf ihren Profilen hinterlassen, wie bei ein Gästebuch Eintrag.
  * Chat
       * Instant Messenger
-        * Chatfenster bei dem Freunde sich untereinander Textnachrichten zuschicken können
- * Achievments
+        * Chatfenster bei dem Freunde sich untereinander Textnachrichten zuschicken können.
+ * Achievements
       * Record Tracking
-        * Ein Erfolgssystem bei dem eine Art Medaille freigeschaltet werden kann, dessen Freischaltbedingung durch ein bestimmtes Ereignis im Spiel ausgelöst wird.
+        * Ein Erfolgssystem bei dem eine Art Medaille freigeschaltet werden kann, dessen Freischaltbedingung durch ein bestimmtes Ereignis im Spiel 
+          ausgelöst wird.
