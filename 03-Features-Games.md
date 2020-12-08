@@ -59,7 +59,8 @@
  * Munitionssystem
    * Die Anzahl der Schüsse die der Spieler pro Magazin auslösen kann. Dafür muss eine Funktion zum Nachladen vorhanden sein die nach einem leeren Magazin aufgerufen wird und auch manuell für ein vorzeitiges Nachladen benutzbar wäre.
  * Zeitbegrenzung
-   * Zeitlimit der den Spielablauf irgendwann unterbricht, da der Highscore nicht nach Erreichen eines Ziels oder scheitern einer Aufgabe bestimmt wird.
+   * Zeitlimit der den Spielablauf irgendwann unterbricht, da der Highscore nicht nach Erreichen eines Ziels oder scheitern einer Aufgabe bestimmt wird. 
+     Bestimmte Ziele geben dem Spieler zusätzliche Zeit.
  * Highscore Counter
    * Highscore wird durch die Anzahl der getroffenen Ziele während des vorgegebenen Zeit Limits bestimmt.
 
