@@ -57,7 +57,7 @@
       * (Globaler Highscore)
 
 ## Nice-to-have Features
-* Freundesliste
+ * Freundesliste
       * Freunde hinzufügen
         * User können andere User über eine Form von ID ihrer eigenen Freundesliste hinzufügen.
       * Highlighten von Freunden
