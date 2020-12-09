@@ -1,20 +1,6 @@
-## Must-have Features
+# Must-have Features
 
-### Tab Jumper 
- * Ein Spiel bei dem eine Figur durch Interaktion des Benutzers (z.B. Klicken) gesteuert wird, bzw. dadurch ein Impuls zur Bewegung bekommt und damit durch eine Reihe von Hindernissen manövrieren muss, um eine möglichst hohe Punktzahl zu erreichen die am Ende durch die Zahl der überwundenen Hindernisse als Highscore festgehalten wird.
-
-#### High Priority
- * Player Character
-   * Figur die durch den Spieler kontrolliert wird. Alle grundlegenden Funktionen zum Steuern der Figur sind vorhanden.
- * Hindernisse
-   * Objekte denen ausgewichen werden muss. Kollisionsabfrage mit der Spielerfigur, die bei Kontakt das Spiel beendet (Game Over).
- * Highscore Counter
-   * Zähler für den erzielten Score, der durch die Anzahl der über windeten Hindernisse bestimmt wird.
-#### Medium Priority
- * Grafiken
-   * Grafiken die das Spiel hübscher gestalten sollen.
- * steigende Schwierigkeit
-   * Dynamische Anpassung des Schwierigkeitsgrads in Abhängigkeit zum Fortschritt des Spielers. So dass die Hindernisse z.b. kleinere Lücken bekommen je höher der Score steigt. 
+## High Priority
 
 ### Snake 
  * Klassische Snake Funktionalität. Der Benutzer steuert die "Snake" über das Spielfeld um Objekte einzusammeln die den Benutzer immer mehr in der Bewegung einschränken wird, bis der Spieler Kontakt mit sich selbst (oder ggf. der Wand) aktiviert und das Spiel beendet wird.
@@ -48,6 +34,24 @@
    * Grafiken die das Spiel hübscher gestalten sollen.
  * Ball/Schläger Variation
    * Option die Art des Balls oder des Schlägers zu verändern. Das z.B. statt eines Baseballs, ein Tennisball geschlagen werden kann, wodurch sich andere Ergebnisse erzielen lassen.
+
+## Medium Priority
+
+### Tab Jumper 
+ * Ein Spiel bei dem eine Figur durch Interaktion des Benutzers (z.B. Klicken) gesteuert wird, bzw. dadurch ein Impuls zur Bewegung bekommt und damit durch eine Reihe von Hindernissen manövrieren muss, um eine möglichst hohe Punktzahl zu erreichen die am Ende durch die Zahl der überwundenen Hindernisse als Highscore festgehalten wird.
+
+#### High Priority
+ * Player Character
+   * Figur die durch den Spieler kontrolliert wird. Alle grundlegenden Funktionen zum Steuern der Figur sind vorhanden.
+ * Hindernisse
+   * Objekte denen ausgewichen werden muss. Kollisionsabfrage mit der Spielerfigur, die bei Kontakt das Spiel beendet (Game Over).
+ * Highscore Counter
+   * Zähler für den erzielten Score, der durch die Anzahl der über windeten Hindernisse bestimmt wird.
+#### Medium Priority
+ * Grafiken
+   * Grafiken die das Spiel hübscher gestalten sollen.
+ * steigende Schwierigkeit
+   * Dynamische Anpassung des Schwierigkeitsgrads in Abhängigkeit zum Fortschritt des Spielers. So dass die Hindernisse z.b. kleinere Lücken bekommen je höher der Score steigt. 
 
 ### Moorhuhn-like
  * Ziele bewegen sich über das Spielfenster und müssen durch eine vom Spieler geführte Waffe zerstört werden. Highscore wird ermittelt über die Anzahl der erfolgreich getroffenen Ziele während Ablauf der Zeit
