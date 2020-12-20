@@ -1,7 +1,7 @@
 ## Must-have Features
 
-Auch unangemeldet verfügbar <br/>
 **Nur für registrierte und angemeldete Benutzer verfügbar**
+Auch unangemeldet verfügbar <br/>
 
 ###  High Priority
  
