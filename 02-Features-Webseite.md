@@ -1,5 +1,8 @@
 ## Must-have Features
 
+Auch unangemeldet verfügbar <br/>
+**Nur für registrierte und angemeldete Benutzer verfügbar**
+
 ###  High Priority
  
  * 1 Basic Account Verwaltung
@@ -55,7 +58,6 @@
         * Seite, auf der die Highscores aller Spiele einzusehen sind.
       * 8.2 Auswahl der Spiele
         * Es kann speziell nach den Highscores bestimmter Spiele gesucht werden.
-      * 8.3 (Globaler Highscore)
 
 ## Nice-to-have Features
  * **9 Freundesliste**
