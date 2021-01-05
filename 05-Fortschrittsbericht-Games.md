@@ -14,7 +14,7 @@
    * Zähler für den erzielten Score, der durch die Länge und damit der Anzahl der gesammelten Food Stücke.
 
 
-### 2. Spiel Shooter
+### 2. Spiel (Shooter)
  * Ein Spiel welches den Einsatz eines der gegebenen Physics Systeme verwendet. Zuvor geplantes Baseball Spiel wurde durch andere Idee ersetzt aufgrund von fehlenden Plug-ins zur Umsetzung. Hoch Priorisierte Funktionen wurden zum Großteil umgesetzt, leiden jedoch noch unter paar "Bugs".
 
 #### High Priority
