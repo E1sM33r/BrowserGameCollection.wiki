@@ -1,7 +1,5 @@
 ## Review 1
 
-## High Priority
-
 ### 1. Spiel (Snake)
  * Alle der hoch priorisierte Anforderungen wurden erfüllt:
 
@@ -13,8 +11,11 @@
  * 1.3 Highscore Counter
    * Zähler für den erzielten Score, der durch die Länge und damit der Anzahl der gesammelten Food Stücke.
 
+### 2.Spiel (Tap Jumper)
 
-### 2. Spiel (Shooter)
+### 3.Spiel (Moorhuhn)
+
+### 4. Spiel (Shooter)
  * Ein Spiel welches den Einsatz eines der gegebenen Physics Systeme verwendet. Zuvor geplantes Baseball Spiel wurde durch andere Idee ersetzt aufgrund von fehlenden Plug-ins zur Umsetzung. Hoch Priorisierte Funktionen wurden zum Großteil umgesetzt, leiden jedoch noch unter paar "Bugs".
 
 #### High Priority
@@ -24,4 +25,6 @@
    * Implementierung des Physics Systems zur Berechnung der Flugbahn. Kollisionen mit Objekt vorhanden, aber aktuell nur mit einem target.
  * 2.3 Counter
    * Zeit und Ergebnis werden dargestellt.
+
+
 
