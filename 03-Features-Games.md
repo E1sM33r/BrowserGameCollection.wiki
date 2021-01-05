@@ -23,8 +23,8 @@
  * Ein Spiel bei dem die Funktionalität des Schlägers in Zusammenspiel mit einem der Physics Systeme arbeiten soll. Der zu Beginn fallende Ball muss mit einem guten Timing erwischt werden um in einer bestimmten Geschwindigkeit durch die Luft geschossen zu werden.
 
 #### High Priority
- * 2.1 Schläger
-   * Figur die durch den Spieler kontrolliert wird. Schlag Bewegung wird durch ein Befehl des Spielers erteilt.
+ * 2.1 Objekt
+   * Figur die durch den Spieler kontrolliert wird. Bewegung wird durch ein Befehl des Spielers erteilt.
  * 2.2 Physics
    * Implementierung des Physics Systems zur Berechnung der Flugbahn. Je nach Einschlagswinkel des Spielers auf den Ball muss der Ball eine unterschiedlich lange Strecke fliegen.
  * 2.3 Highscore Counter
