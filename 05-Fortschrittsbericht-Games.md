@@ -14,14 +14,14 @@
    * Zähler für den erzielten Score, der durch die Länge und damit der Anzahl der gesammelten Food Stücke.
 
 
-### 2. Spiel (xxx)
+### 2. Spiel Shooter
  * Ein Spiel welches den Einsatz eines der gegebenen Physics Systeme verwendet. Zuvor geplantes Baseball Spiel wurde durch andere Idee ersetzt aufgrund von fehlenden Plug-ins zur Umsetzung. Hoch Priorisierte Funktionen wurden zum Großteil umgesetzt, leiden jedoch noch unter paar "Bugs".
 
 #### High Priority
  * 2.1 Objekt
    * Figur die durch den Spieler kontrolliert wird. Bewegung wird durch ein Befehl des Spielers erteilt.
  * 2.2 Physics
-   * Implementierung des Physics Systems zur Berechnung der Flugbahn. unterschiedlich lange Strecke fliegen.
- * 2.3 Highscore Counter
-   * Das bemessene Ergebnis wird dargestellt.
+   * Implementierung des Physics Systems zur Berechnung der Flugbahn. Kollisionen mit Objekt vorhanden, aber aktuell nur mit einem target.
+ * 2.3 Counter
+   * Zeit und Ergebnis werden dargestellt.
 
