@@ -14,7 +14,7 @@ Auf diese Weise erstellte "Objekte" können dann z.b. über das Stichwort "physi
 ### 1.Spiel(Snake)
  * Snake war zum Glück ein sehr geläufiges Beispiel für solche Übungen. Durch Phaser lassen sich Funktionen wie die Bewegung der Schlange relativ einfach umsetzen. Besonderheiten dabei waren eher das Positionieren nachfolgender Körperteile die im Zusammenspiel mit dem verteilten Food zu einem wachsenden Körper beitrugen.
 ### 2. Spiel (Tap Jumper)
-* Wie auch bei Snake gab es zu diesem Beispiel viele verschiedene Umsetzungen, an denen wir uns inspirieren konnten. Die Steuerung der Spielerfigur war kein großes Problem, da diese lediglich aus einer Taste besteht, welche die Figur höher fliegen lässt. Die erstellen der Röhren mit zufälligen Löchern und deren Bewegung und Kollisionsabfrage war etwas komplexer, mit Hilfe von anderen Beispielen aber auch keine große Schwierigkeit. 
+* Wie auch bei Snake gab es zu diesem Beispiel viele verschiedene Umsetzungen, an denen wir uns inspirieren konnten. Die Steuerung der Spielerfigur war kein großes Problem, da diese lediglich aus einer Taste besteht, welche die Figur höher fliegen lässt. Die Erstellung der Röhren mit zufälligen Löchern und deren Bewegung und Kollisionsabfrage war etwas komplexer, mit Hilfe von anderen Beispielen aber auch keine große Schwierigkeit. 
 
 ### 3. Spiel (Moorhuhn)
 * Für Moorhuhn haben wir uns keine Umsetzung angeschaut, sondern selbst rumprobiert, da wir aus den vorherigen beiden Spielen die Grundlagen bereits umgesetzt hatten. Außerdem haben wir einige weitere Funktionen wie Custom Cursor, aber vor allem auch Sounds getestet. Die Sounds sind momentan noch nicht final, und auch Funktionen wie Lautstärke anpassen werden ggf. noch ergänzt.
