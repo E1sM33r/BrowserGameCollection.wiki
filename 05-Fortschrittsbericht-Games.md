@@ -1,6 +1,6 @@
 ## Review 1
 High Priority
-### 1. Spiel (Snake)
+### Allgemein
  * Alle der hoch priorisierte Anforderungen wurden erfüllt
 
 #### 
@@ -8,6 +8,7 @@ High Priority
 Um so eine Szene zu öffnen wird erstmal eine config erstellt die Höhe und Breite des Spielfensters festlegt, je nach Einsatzbereich wird hier auch das Physics System definiert. 
 Über "function preload()" lassen sich zum Beispiel die zur Nutzung geplanten Bilder ganz leicht laden in dem man den Pfad des Bildes angibt und zusätzlich den Namen definiert der nachfolgend im Gebrauch zum Einsatz kommt. Dieses Bild kann dann über add.image() und die jeweiligen Koordinaten in der Szene platziert werden.
 Auf diese Weise erstellte "Objekte" können dann z.b. über das Stichwort "physics" zu beweglichen Dingen in der Szene verändert werden, so dass unter anderem eine festgelegte Gravität darauf wirkt.
+
 
 
 ### 2.Spiel (Tap Jumper)
