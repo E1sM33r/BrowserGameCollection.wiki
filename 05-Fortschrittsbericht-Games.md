@@ -9,22 +9,16 @@ Um so eine Szene zu öffnen wird erstmal eine config erstellt die Höhe und Brei
 Über "function preload()" lassen sich zum Beispiel die zur Nutzung geplanten Bilder ganz leicht laden in dem man den Pfad des Bildes angibt und zusätzlich den Namen definiert der nachfolgend im Gebrauch zum Einsatz kommt. Dieses Bild kann dann über add.image() und die jeweiligen Koordinaten in der Szene platziert werden.
 Auf diese Weise erstellte "Objekte" können dann z.b. über das Stichwort "physics" zu beweglichen Dingen in der Szene verändert werden, so dass unter anderem eine festgelegte Gravität darauf wirkt.
 
-
-
+### 1.Spiel(Snake)
+ * Snake war zum Glück ein sehr geläufiges Beispiel für solche Übungen. Durch Phaser lassen sich Funktionen wie die Bewegung der Schlange relativ einfach umsetzen. Besonderheiten dabei waren eher das Positionieren nachfolgender Körperteile die im Zusammenspiel mit dem verteilten Food zu einem wachsenden Körper beitrugen.
 ### 2.Spiel (Tap Jumper)
 
 ### 3.Spiel (Moorhuhn)
 
 ### 4. Spiel (Shooter)
- * Ein Spiel welches den Einsatz eines der gegebenen Physics Systeme verwendet. Zuvor geplantes Baseball Spiel wurde durch andere Idee ersetzt aufgrund von fehlenden Plug-ins zur Umsetzung. Hoch Priorisierte Funktionen wurden zum Großteil umgesetzt, leiden jedoch noch unter paar "Bugs".
+ * Ersatz des zuvor geplanten Baseball Spiels. Damit trotzdem der Einsatz von einem Physics System zum Einsatz kommt.
 
 #### High Priority
- * 2.1 Objekt
-   * Figur die durch den Spieler kontrolliert wird. Bewegung wird durch ein Befehl des Spielers erteilt.
- * 2.2 Physics
-   * Implementierung des Physics Systems zur Berechnung der Flugbahn. Kollisionen mit Objekt vorhanden, aber aktuell nur mit einem target.
- * 2.3 Counter
-   * Zeit und Ergebnis werden dargestellt.
-
+ * Im Vergleich zu anderen Beispielen wurde die Steuerung des "Spieler Charakters" diesmal durch Bewegung der Maus umgesetzt. So dass der Cursor beim Klick den Winkel in Relation zu einem Objekt in der Szene speichert, wodurch der Abschusswinkel bestimmt wird. Außerdem kam der Einsatz von Kollision vor um zu bestimmten wann der Schuss das Target trifft und dadurch die Zerstörung aktiviert.
 
 
