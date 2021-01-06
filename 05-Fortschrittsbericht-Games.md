@@ -1,15 +1,12 @@
 ## Review 1
-
+High Priority
 ### 1. Spiel (Snake)
- * Alle der hoch priorisierte Anforderungen wurden erfüllt:
+ * Alle der hoch priorisierte Anforderungen wurden erfüllt
 
 #### 
- * 1.1 Player Character
-   * Figur die durch den Spieler kontrolliert wird. Alle grundlegenden Funktionen zum Steuern der Figur sind vorhanden.
- * 1.2 Food
-   * Objekte die auf dem Feld liegen und eingesammelt werden können, und dafür sorgen dass die Schlange/der Spieler Charakter wächst. 
- * 1.3 Highscore Counter
-   * Zähler für den erzielten Score, der durch die Länge und damit der Anzahl der gesammelten Food Stücke.
+ * Für die Umsetzung der Spiele in Phaser, wurden die von Haus aus vorhandenen Funktionen verwendet. Da es für die gängigsten Optionen, die man für ein Spiel zur Umsetzung braucht, viele Beispiele gibt, konnte man sich gut anhand dieser entlang arbeiten. Um dem Entwickler zu zeigen welche Funktionen, welche Wirkung haben, werden dafür einzelne visuelle Beispiele auf der Website vorgestellt um ein Gefühl für die jeweiligen Einsatzzwecke zu bekommen. So lassen sich zum Beispiel Bilder ganz leicht einfügen, in dem man den Pfad des Bildes angibt und das Bild dann nur noch über add.image() und die jeweiligen Koordinaten in der Szene platziert.
+Auf diese Weise erstellte "Objekte" können dann z.b. über das Stichwort "physics" zu beweglichen Dingen in der Szene verändert werden, so dass unter anderem eine festgelegte Gravität darauf wirkt.
+
 
 ### 2.Spiel (Tap Jumper)
 
