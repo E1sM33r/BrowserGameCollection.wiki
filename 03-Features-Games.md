@@ -19,21 +19,21 @@
    * Weitere Objekte bzw. Food-Items, welche spezielle Effekte hervorrufen können und unterschiedlich viele Punkte geben. Beispiele: invertierte 
      Steuerung oder Tempo Boost. 
 
-### 2. Baseball
- * Ein Spiel bei dem die Funktionalität des Schlägers in Zusammenspiel mit einem der Physics Systeme arbeiten soll. Der zu Beginn fallende Ball muss mit einem guten Timing erwischt werden um in einer bestimmten Geschwindigkeit durch die Luft geschossen zu werden.
+### 2. Shooter
+ * Ein Spiel welches den Einsatz eines der gegebenen Physics Systeme verwendet. Zuvor geplantes Baseball Spiel wurde durch andere Idee ersetzt aufgrund von fehlenden Plug-ins zur Umsetzung. Hoch Priorisierte Funktionen wurden zum Großteil umgesetzt, leiden jedoch noch unter paar "Bugs".
 
 #### High Priority
  * 2.1 Objekt
    * Figur die durch den Spieler kontrolliert wird. Bewegung wird durch ein Befehl des Spielers erteilt.
  * 2.2 Physics
-   * Implementierung des Physics Systems zur Berechnung der Flugbahn. Je nach Einschlagswinkel des Spielers auf den Ball muss der Ball eine unterschiedlich lange Strecke fliegen.
- * 2.3 Highscore Counter
-   * Das Ergebnis, dass durch die erzielte Strecke, also dem Flug des Balls gemessen wird.
+   * Implementierung des Physics Systems zur Berechnung der Flugbahn. Kollisionen mit Objekt vorhanden, aber aktuell nur mit einem target.
+ * 2.3 Counter
+   * Zeit und Ergebnis werden dargestellt.
 #### Medium Priority
  * 2.4 Grafiken
    * Grafiken die das Spiel hübscher gestalten sollen.
- * 2.5 Ball/Schläger Variation
-   * Option die Art des Balls oder des Schlägers zu verändern. Das z.B. statt eines Baseballs, ein Tennisball geschlagen werden kann, wodurch sich andere Ergebnisse erzielen lassen.
+ * 2.5 Ziel/Hinderniss Variation
+   * Verschiedene Ziele und Hindernisse mit unterschiedlichen Eigenschaften, z.B. größer/kleiner, mehr Punkte, Hindernisse mit verschiedenen verschiedenen Eigenschaften (z.B. Gummi, Klebrig, etc.)
 
 ## Medium Priority
 
