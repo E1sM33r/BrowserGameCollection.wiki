@@ -13,6 +13,7 @@ Auf diese Weise erstellte "Objekte" können dann z.b. über das Stichwort "physi
 
 ### 1.Spiel(Snake)
  * Snake war zum Glück ein sehr geläufiges Beispiel für solche Übungen. Durch Phaser lassen sich Funktionen wie die Bewegung der Schlange relativ einfach umsetzen. Besonderheiten dabei waren eher das Positionieren nachfolgender Körperteile die im Zusammenspiel mit dem verteilten Food zu einem wachsenden Körper beitrugen.
+ * Bugfixes vorgenommen
 ### 2. Spiel (Tap Jumper)
 * Wie auch bei Snake gab es zu diesem Beispiel viele verschiedene Umsetzungen, an denen wir uns inspirieren konnten. Die Steuerung der Spielerfigur war kein großes Problem, da diese lediglich aus einer Taste besteht, welche die Figur höher fliegen lässt. Die Erstellung der Röhren mit zufälligen Löchern und deren Bewegung und Kollisionsabfrage war etwas komplexer, mit Hilfe von anderen Beispielen aber auch keine große Schwierigkeit. 
 
@@ -24,5 +25,6 @@ Auf diese Weise erstellte "Objekte" können dann z.b. über das Stichwort "physi
 
 #### High Priority
  * Im Vergleich zu anderen Beispielen wurde die Steuerung des "Spieler Charakters" diesmal durch Bewegung der Maus umgesetzt. So dass der Cursor beim Klick den Winkel in Relation zu einem Objekt in der Szene speichert, wodurch der Abschusswinkel bestimmt wird. Außerdem kam der Einsatz von Kollision vor um zu bestimmten wann der Schuss das Target trifft und dadurch die Zerstörung aktiviert.
+ * Spiel vervollständigt
 
 
