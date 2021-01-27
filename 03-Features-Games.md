@@ -80,5 +80,3 @@
 #### Medium Priority
  * 5.1 Externe Spiele hinzufügen
    * Die Möglichkeit weitere Open Source Spiele von Phaser, zur Füllung der Spieleseite, hinzuzufügen.
- * 6.1 Achievement Belohnungen
-   * Für das Erfüllen von den Achievements kann der Benutzer z.B. customizable Gear freischalten, die bestimmte Elemente in den jeweiligen Spielen dann verändern kann.
