@@ -39,7 +39,7 @@ Auch unangemeldet verfügbar
         * Eine Bewertung kann für das Spiel hinterlassen werden die in Form von 1 bis 5 Sternen verteilt werden darf.
       * 5.2 Durchschnittswertung
         * Zusammenfassung der verteilten Bewertungen aller User.
-      * 5.3 Suche durch Bewertung 
+      * 5.3 Filterung nach Bewertung 
         * Benutzer können Spiele nach Bewertungen filtern.
  * **6 Games merken**
       * 6.1 Favorisieren der Spiele
