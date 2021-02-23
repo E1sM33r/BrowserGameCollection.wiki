@@ -16,7 +16,7 @@
  * 1.4 Grafiken
    * Grafiken die das Spiel hübscher gestalten sollen.
  * 1.5 Zusätzliche Items
-   * Weitere Objekte bzw. Food-Items, welche spezielle Effekte hervorrufen können und unterschiedlich viele Punkte geben. Beispiele: invertierte 
+   * Weitere Food-Items, welche spezielle Effekte hervorrufen können und unterschiedlich viele Punkte geben. Beispiele: invertierte 
      Steuerung oder Tempo Boost. 
 
 ### 2. Shooter
@@ -33,7 +33,7 @@
  * 2.4 Grafiken
    * Grafiken die das Spiel hübscher gestalten sollen.
  * 2.5 Ziel/Hinderniss Variation
-   * Verschiedene Ziele und Hindernisse mit unterschiedlichen Eigenschaften, z.B. größer/kleiner, mehr Punkte, Hindernisse mit verschiedenen verschiedenen Eigenschaften (z.B. Gummi, Klebrig, etc.)
+   * Verschiedene Ziele und Hindernisse mit unterschiedlichen Eigenschaften, z.B. größer/kleiner, mehr Punkte, Hindernisse mit verschiedenen verschiedenen Eigenschaften 
 
 ## Medium Priority
 
