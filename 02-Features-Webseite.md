@@ -3,6 +3,8 @@
 **Nur für registrierte und angemeldete Benutzer verfügbar** <br/>
 Auch unangemeldet verfügbar 
 
+**Umgesetzt**
+
 ###  High Priority
  
  * 1 Basic Account Verwaltung
@@ -60,18 +62,21 @@ Auch unangemeldet verfügbar
         * Es kann speziell nach den Highscores bestimmter Spiele gesucht werden.
 
 ## Nice-to-have Features
+ * **10 Kommentare**
+      * 10.1 Kommentare unter Spielen
+        * Benutzer können für jedes Spiel Kommentare verfassen
+      * 10.2 Kommentarbereich auf Profilen
+        * Spieler können sich gegenseitig Kommentare auf ihren Profilen hinterlassen, wie bei ein Gästebuch Eintrag.
+
  * **9 Freundesliste**
       * 9.1 Freunde hinzufügen
         * User können andere User an Freundesanfrage senden und zu ihrer Freundesliste hinzufügen.
       * 9.2 Hervorheben von Freunden in Highscores
         * Personen aus der Freundesliste können auf den Listen für die Highscores hervorgehoben werden, um sich direkt mit seinen Freunden zu 
           vergleichen.
-     
- * **10 Kommentare**
-      * 10.1 Kommentare unter Spielen
-        * Benutzer können für jedes Spiel Kommentare verfassen
-      * 10.2 Kommentarbereich auf Profilen
-        * Spieler können sich gegenseitig Kommentare auf ihren Profilen hinterlassen, wie bei ein Gästebuch Eintrag.
+    
+**Nicht umgesetzt**
+
  * **11 Chat**
       * Instant Messenger
         * Chatfenster bei dem Freunde sich untereinander Textnachrichten zuschicken können.
