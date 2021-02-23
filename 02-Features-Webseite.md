@@ -65,9 +65,7 @@ Auch unangemeldet verfügbar
  * **10 Kommentare**
       * 10.1 Kommentare unter Spielen
         * Benutzer können für jedes Spiel Kommentare verfassen
-      * 10.2 Kommentarbereich auf Profilen
-        * Spieler können sich gegenseitig Kommentare auf ihren Profilen hinterlassen, wie bei ein Gästebuch Eintrag.
-
+    
  * **9 Freundesliste**
       * 9.1 Freunde hinzufügen
         * User können andere User an Freundesanfrage senden und zu ihrer Freundesliste hinzufügen.
