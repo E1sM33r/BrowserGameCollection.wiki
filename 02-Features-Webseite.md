@@ -3,7 +3,7 @@
 **Nur für registrierte und angemeldete Benutzer verfügbar** <br/>
 Auch unangemeldet verfügbar 
 
-**Umgesetzt**
+# **Umgesetzt**
 
 ###  High Priority
  
@@ -75,7 +75,7 @@ Auch unangemeldet verfügbar
         * Personen aus der Freundesliste können auf den Listen für die Highscores hervorgehoben werden, um sich direkt mit seinen Freunden zu 
           vergleichen.
     
-**Nicht umgesetzt**
+# **Nicht umgesetzt**
 
  * **11 Chat**
       * Instant Messenger
