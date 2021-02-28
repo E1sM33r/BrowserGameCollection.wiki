@@ -1,4 +1,6 @@
-# Must-have Features
+## Must-have Features
+
+# **Umgesetzt**
 
 ## High Priority
 
@@ -80,3 +82,5 @@
 #### Medium Priority
  * 5.1 Externe Spiele hinzufügen
    * Die Möglichkeit weitere Open Source Spiele von Phaser, zur Füllung der Spieleseite, hinzuzufügen.
+
+
